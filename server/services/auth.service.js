@@ -1,4 +1,3 @@
-
 import { User } from "../models/User.js";
 import { comparePassword, hashPassword } from "../utils/bcrypt.utils.js";
 import { generateToken } from "../utils/jwt.utils.js";
